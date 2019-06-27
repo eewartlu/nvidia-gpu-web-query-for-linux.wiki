@@ -1,4 +1,4 @@
-Welcome to the linux-nvidia-gpu-web-query wiki!
+Welcome to the NVIDIA GPU web query for Linux
 
 
 ## Readme from "nvidia-smi --help-query-gpu"
@@ -12,6 +12,6 @@ Welcome to the linux-nvidia-gpu-web-query wiki!
 
 
 ## Note
-* The more GPU you have the more time it take to return the result (CPU, Ram, SSD not related)
+* The more GPU you have the more time it takes to return the result (CPU, Ram and SSD are not related)
 * If any query provide more than 1 code like ["clocks.current.graphics" or "clocks.gr"]. We'll use the first one
-* Size of return JSON file for 12 GPUs is approx 44KB
+* Size of JSON file for 12 GPUs is approx 44KB
