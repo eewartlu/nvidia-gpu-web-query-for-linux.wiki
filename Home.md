@@ -1,12 +1,12 @@
 Welcome to the linux-nvidia-gpu-web-query wiki!
 
 
-## Readme from --help-query-gpu
+## Readme from "nvidia-smi --help-query-gpu"
 * Nvidia version 410.48
 
 
 ## Our system
-* Ubuntu Server 1* 6.04 LTS with Apache2, PHP7.0, Nvidia 410.48
+* Ubuntu Server 16.04 LTS with Apache2, PHP7.0, Nvidia 410.48
 * Ubuntu Server 18.04 LTS with Apache2, PHP7.0, Nvidia 410.48
 * We've maximum 12 GPUs in one rig
 
