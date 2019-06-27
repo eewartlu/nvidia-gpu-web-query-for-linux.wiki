@@ -2,7 +2,7 @@ Welcome to the NVIDIA GPU web query for Linux
 
 
 ## Readme from "nvidia-smi --help-query-gpu"
-* Nvidia version 410.48
+* [NVIDIA version 410.48](https://github.com/eewartlu/nvidia-gpu-web-query-for-linux/wiki/Help-of-Nvidia-410.48)
 
 
 ## Our system
