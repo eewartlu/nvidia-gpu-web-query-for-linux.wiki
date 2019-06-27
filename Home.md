@@ -13,5 +13,5 @@ Welcome to the linux-nvidia-gpu-web-query wiki!
 
 ## Note
 * The more GPU you have the more time it take to return the result (CPU, Ram, SSD not related)
-
+* If any query provide more than 1 code like ["clocks.current.graphics" or "clocks.gr"]. We'll use the first one
 
